@@ -11,7 +11,7 @@ const AUTH_COOKIE_NAME = 'admin_session';
 const COOKIE_OPTIONS = {
   httpOnly: true,
   secure: env.nodeEnv === 'production',
-  sameSite: 'strict',
+  sameSite: env.nodeEnv === 'production' ? 'none' : 'lax',
   path: '/api/v1',
 };
 
