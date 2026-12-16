@@ -1,0 +1,79 @@
+
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+
+node_modules/
+**/node_modules/
+
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+
+# Mengabaikan seluruh file environment
+# di root maupun subfolder proyek.
+**/.env
+**/.env.*
+
+# Tetap mengizinkan template environment
+# agar dapat dibagikan melalui Git.
+!**/.env.example
+!**/.env.*.example
+
+
+# ==========================================
+# BUILD OUTPUT
+# ==========================================
+
+**/dist/
+**/build/
+
+
+# ==========================================
+# TEST & COVERAGE OUTPUT
+# ==========================================
+
+**/coverage/
+**/.nyc_output/
+
+
+# ==========================================
+# LOG FILES
+# ==========================================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==========================================
+# EDITORS & IDE
+# ==========================================
+
+.vscode/
+.idea/
+
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# User uploaded files (keep directory, exclude actual images)
+backend/uploads/reference-images/*
+!backend/uploads/reference-images/.gitkeep

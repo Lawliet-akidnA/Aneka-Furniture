@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #F4F3EF;
+  --color-surface: #FFFFFF;
+  --color-primary: #354B3E;
+  --color-primary-hover: #26372E;
+  --color-wood: #85704F;
+  --color-foreground: #252B27;
+  --color-muted: #69716B;
+  --color-border: #E7E4DC;
+  --color-surface-muted: #F5F4EF;
+  --color-success-bg: #E8F1EA;
+  --color-success-text: #2F6548;
+  --color-warning-bg: #F7EEDB;
+  --color-warning-text: #8A5A16;
+  --color-info-bg: #E8F0F8;
+  --color-info-text: #315D86;
+  --color-danger-bg: #F9E8E6;
+  --color-danger-text: #A33B32;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    min-width: 320px;
+    min-height: 100%;
+    background: var(--color-background);
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: rgb(53 75 62 / 16%);
+  }
+}
