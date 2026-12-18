@@ -1,4 +1,4 @@
-# Keputusan Proyek — Aneka Furniture
+# Keputusan Proyek - Aneka Furniture
 
 Dokumen ini merupakan sumber keputusan teknis dan bisnis untuk pengembangan MVP Aneka Furniture. Isinya diselaraskan dengan implementasi backend, keputusan frontend, serta konfigurasi deployment yang digunakan.
 
