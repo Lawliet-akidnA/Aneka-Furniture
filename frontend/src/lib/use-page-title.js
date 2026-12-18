@@ -9,6 +9,6 @@ const STORE_NAME = 'Aneka Furniture';
  */
 export function usePageTitle(pageName) {
   useEffect(() => {
-    document.title = pageName ? `${pageName} — ${STORE_NAME}` : STORE_NAME;
+    document.title = pageName ? `${pageName} - ${STORE_NAME}` : STORE_NAME;
   }, [pageName]);
 }
