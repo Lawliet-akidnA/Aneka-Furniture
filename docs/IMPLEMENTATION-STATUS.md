@@ -1,4 +1,4 @@
-# Status Implementasi — Aneka Furniture
+# Status Implementasi - Aneka Furniture
 
 ## Selesai
 
