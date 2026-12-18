@@ -341,6 +341,6 @@ Panduan deployment:
 
 ## Dokumentasi Tambahan
 
-- `docs/DESIGN-SYSTEM.md` — Pedoman desain dan komponen frontend.
-- `docs/IMPLEMENTATION-STATUS.md` — Status implementasi dan pengujian aplikasi.
-- `docs/DEPLOY-VERCEL-NEON.md` — Panduan deployment ke Vercel dan Neon PostgreSQL.
+- `docs/DESIGN-SYSTEM.md` - Pedoman desain dan komponen frontend.
+- `docs/IMPLEMENTATION-STATUS.md` - Status implementasi dan pengujian aplikasi.
+- `docs/DEPLOY-VERCEL-NEON.md` - Panduan deployment ke Vercel dan Neon PostgreSQL.
